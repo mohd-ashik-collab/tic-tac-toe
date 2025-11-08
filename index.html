@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game</title>
+    <link rel="stylesheet" href="./Style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="info">
+            <div class="x">X</div><div class="o">O</div>
+            <div class="turn" id="xotrun">X-TURN</div><div class="restart" id="Restart" onclick="Restartt()">&#x21BB;</div>
+        </div> 
+        <div>
+            <div class="row">
+                <div class="box x" id="box-1-1" onclick="XO1()"></div>
+                <div class="box x" id="box-1-2" onclick="XO2()"></div>
+                <div class="box x" id="box-1-3" onclick="XO3()"></div>
+            </div>
+            <div class="row">
+                <div class="box x" id="box-2-1" onclick="XO4()"></div>
+                <div class="box x" id="box-2-2" onclick="XO5()"></div>
+                <div class="box x" id="box-2-3" onclick="XO6()"></div>
+            </div>
+            <div class="row">
+                <div class="box x" id="box-3-1" onclick="XO7()"></div>
+                <div class="box x" id="box-3-2" onclick="XO8()"></div>
+                <div class="box x" id="box-3-3" onclick="XO9()"></div>
+            </div>
+        </div>
+        <div class="score">
+            <div class="p1" id="Player-1"></div>
+            <div class="refresh" id="refresh-p" onclick="Restart_Point()">&nbsp;&nbsp;Click here &nbsp;Restart a game</div>
+            <div class="p2" id="Player-2"></div>
+        </div>
+    </div>   
+    <script src="./game.js"></script>
+</body>
+</html>
